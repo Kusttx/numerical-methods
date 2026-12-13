@@ -9,12 +9,11 @@
 | Учебный год | 2026 |
 | Среда | PyCharm, Python |
 
-# НАВИГАЦИЯ
+## НАВИГАЦИЯ
 
 | Папка | Содержание |
 |---|---|
-| [practice](practice/README.md) | Практические работы |
-| [homework](homework/README.md) | Домашние задания |
-| [exams](exams/README.md) | Контрольные |
-
-| [theory](theory/README.md) | Теория |
+| [practice](practice/) | Практические работы |
+| [homework](homework/) | Домашние задания |
+| [exams](exams/) | Контрольные |
+| [theory](theory/) | Теория |
